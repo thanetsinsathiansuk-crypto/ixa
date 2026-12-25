@@ -1,3 +1,0 @@
-{"type":"minecraft:crafting_shaped","pattern":["  I"," N ","B  "],
-"key":{"I":{"item":"minecraft:iron_block"},"N":{"item":"minecraft:nether_star"},"B":{"item":"minecraft:netherite_ingot"}},
-"result":{"item":"ixalance:ixa"}}
